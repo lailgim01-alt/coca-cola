@@ -1001,16 +1001,6 @@ bindHold('btn-sprint', 'sprint');
       keys.sprint = false;
       joySprint = false;
     }
-
-    // 위로 올리면 점프! (내렸다가 다시 올리면 이단점프/앞구르기)
-    if (dy < -20) {
-      if (joyJumpArmed) {
-        triggerJump();
-        joyJumpArmed = false;
-      }
-    } else if (dy > -10) {
-      joyJumpArmed = true;
-    }
   }
 
   base.addEventListener('pointerdown', (e) => {
